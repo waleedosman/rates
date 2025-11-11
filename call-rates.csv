@@ -1,0 +1,235 @@
+Destination Country,Destination Code,Caller ID Country,Landline Price,Mobile Price
+Andorra,AD,United States,0.1,0.58
+United Arab Emirates,AE,United States,0.52,0.48
+Afghanistan,AF,United States,0.64,0.84
+Antigua and Barbuda,AG,United States,0.76,0.98
+Anguilla,AI,United States,0.76,0.84
+Albania,AL,United States,0.64,1.3
+Armenia,AM,United States,0.6,0.7
+Angola,AO,United States,1.62,0.98
+Argentina,AR,United States,0.08,0.68
+American Samoa,AS,United States,0.82,0.82
+Austria,AT,United States,0.04,0.1
+Australia,AU,United States,0.04,0.16
+Aruba,AW,United States,0.28,0.62
+Aland,AX,United States,0.08,0.08
+Azerbaijan,AZ,United States,0.68,1.04
+Bosnia and Herzegovina,BA,United States,0.54,1.08
+Barbados,BB,United States,0.56,0.78
+Bangladesh,BD,United States,0.12,0.12
+Belgium,BE,United States,0.28,0.98
+Burkina Faso,BF,United States,1.2,1.1
+Bulgaria,BG,United States,0.7,0.7
+Bahrain,BH,United States,0.36,0.4
+Burundi,BI,United States,1.86,1.66
+Benin,BJ,United States,1.18,1.06
+Saint Barthelemy,BL,United States,0.14,0.68
+Bermuda,BM,United States,0.1,0.1
+Brunei,BN,United States,0.4,0.4
+Bolivia,BO,United States,0.52,0.62
+Bonaire,BQ,United States,2.32,0.4
+Brazil,BR,United States,0.04,0.14
+Bahamas,BS,United States,0.62,0.62
+Bhutan,BT,United States,0.32,0.32
+Botswana,BW,United States,0.54,0.7
+Belarus,BY,United States,1.02,1.24
+Belize,BZ,United States,0.6,0.7
+Canada,CA,United States,0.02,0.02
+Cocos (Keeling) Islands,CC,United States,0.04,0.16
+Democratic Republic of the Congo,CD,United States,1.4,1.46
+Central African Republic,CF,United States,2.16,2.2
+Republic of the Congo,CG,United States,1.8,1.8
+Switzerland,CH,United States,0.08,0.34
+Ivory Coast,CI,United States,1.12,1.46
+Cook Islands,CK,United States,4.6,4.6
+Chile,CL,United States,0.08,0.08
+Cameroon,CM,United States,0.82,1.1
+Colombia,CO,United States,0.14,0.06
+Costa Rica,CR,United States,0.06,0.24
+Cuba,CU,United States,2.02,2.02
+Cape Verde,CV,United States,0.66,0.94
+Curacao,CW,United States,0.32,0.4
+Christmas Island,CX,United States,0.04,0.16
+Cyprus,CY,United States,0.14,0.3
+Czech Republic,CZ,United States,0.08,0.24
+Germany,DE,United States,0.04,0.7
+Djibouti,DJ,United States,1.12,1.12
+Denmark,DK,United States,0.04,0.04
+Dominica,DM,United States,1.18,1.18
+Dominican Republic,DO,United States,0.22,0.22
+Algeria,DZ,United States,0.2,2.7
+Ecuador,EC,United States,0.4,0.66
+Estonia,EE,United States,0.14,0.96
+Egypt,EG,United States,0.34,0.34
+Western Sahara,EH,United States,0.7,1.66
+Eritrea,ER,United States,0.68,0.68
+Spain,ES,United States,0.04,0.36
+Ethiopia,ET,United States,0.66,0.8
+Finland,FI,United States,0.08,0.08
+Fiji,FJ,United States,0.86,0.76
+Falkland Islands,FK,United States,6.6,6.6
+Micronesia,FM,United States,1.58,1.58
+Faroe Islands,FO,United States,0.06,0.12
+France,FR,United States,0.04,0.32
+Gabon,GA,United States,1.32,1.38
+United Kingdom,GB,United States,0.04,0.06
+Grenada,GD,United States,0.58,1.04
+Georgia,GE,United States,0.64,0.82
+French Guiana,GF,United States,0.06,0.34
+Guernsey,GG,United States,0.04,0.64
+Ghana,GH,United States,0.82,0.74
+Gibraltar,GI,United States,0.12,0.52
+Greenland,GL,United States,0.96,1.42
+Gambia,GM,United States,1.66,1.66
+Guinea,GN,United States,1.56,1.42
+Guadeloupe,GP,United States,0.14,0.68
+Equatorial Guinea,GQ,United States,1.5,1.4
+Greece,GR,United States,0.1,0.1
+Guatemala,GT,United States,0.46,0.4
+Guam,GU,United States,0.1,0.1
+Guinea-Bissau,GW,United States,2.02,2.02
+Guyana,GY,United States,0.64,0.7
+Hong Kong,HK,United States,0.06,0.1
+Honduras,HN,United States,0.5,0.48
+Croatia,HR,United States,0.44,1.24
+Haiti,HT,United States,0.84,1.58
+Hungary,HU,United States,0.16,0.24
+Indonesia,ID,United States,0.2,0.2
+Ireland,IE,United States,0.04,0.18
+Israel,IL,United States,0.12,0.34
+Isle of Man,IM,United States,0.04,0.64
+India,IN,United States,0.1,0.08
+British Indian Ocean Territory,IO,United States,6.28,6.28
+Iraq,IQ,United States,0.6,0.66
+Iceland,IS,United States,0.06,0.1
+Italy,IT,United States,0.04,0.1
+Jersey,JE,United States,0.04,0.64
+Jamaica,JM,United States,0.82,0.68
+Jordan,JO,United States,0.46,0.52
+Japan,JP,United States,0.14,0.38
+Kenya,KE,United States,0.58,0.6
+Kyrgyzstan,KG,United States,0.62,0.7
+Cambodia,KH,United States,0.2,0.2
+Kiribati,KI,United States,5,5
+Comoros,KM,United States,1.98,1.98
+Saint Kitts and Nevis,KN,United States,0.58,0.66
+South Korea,KR,United States,0.06,0.08
+Kuwait,KW,United States,0.16,0.26
+Cayman Islands,KY,United States,0.68,0.84
+Kazakhstan,KZ,United States,0.5,0.68
+Laos,LA,United States,0.2,0.2
+Lebanon,LB,United States,0.28,0.56
+Saint Lucia,LC,United States,0.96,0.96
+Liechtenstein,LI,United States,0.4,0.54
+Sri Lanka,LK,United States,0.52,0.46
+Liberia,LR,United States,1.38,1.3
+Lesotho,LS,United States,1.8,1.46
+Lithuania,LT,United States,0.38,1
+Luxembourg,LU,United States,0.5,0.46
+Latvia,LV,United States,0.62,0.76
+Libya,LY,United States,0.98,1.04
+Morocco,MA,United States,0.94,1.66
+Monaco,MC,United States,0.24,1.1
+Moldova,MD,United States,0.88,0.88
+Montenegro,ME,United States,0.9,1.42
+Saint Martin,MF,United States,0.14,0.68
+Madagascar,MG,United States,1.92,1.76
+Marshall Islands,MH,United States,0.72,0.72
+North Macedonia,MK,United States,0.82,1.3
+Mali,ML,United States,1.18,1.2
+Myanmar (Burma),MM,United States,0.74,0.74
+Mongolia,MN,United States,0.1,0.1
+Macao,MO,United States,1.26,1.26
+Northern Mariana Islands,MP,United States,0.22,0.22
+Martinique,MQ,United States,0.06,0.54
+Mauritania,MR,United States,1.64,1.86
+Montserrat,MS,United States,1.26,1.26
+Malta,MT,United States,0.44,0.96
+Mauritius,MU,United States,0.42,0.44
+Maldives,MV,United States,2.58,2.62
+Malawi,MW,United States,1.3,1.38
+Mexico,MX,United States,0.02,0.02
+Malaysia,MY,United States,0.1,0.16
+Mozambique,MZ,United States,0.72,0.64
+Namibia,NA,United States,0.28,0.34
+New Caledonia,NC,United States,0.96,0.96
+Niger,NE,United States,0.96,0.92
+Norfolk Island,NF,United States,6.6,6.6
+Nigeria,NG,United States,0.36,0.34
+Nicaragua,NI,United States,0.7,0.84
+Netherlands,NL,United States,0.74,0.74
+Norway,NO,United States,0.04,0.16
+Nepal,NP,United States,0.46,0.5
+New Zealand,NZ,United States,0.06,0.16
+Oman,OM,United States,0.66,0.82
+Panama,PA,United States,0.1,0.66
+Peru,PE,United States,0.12,0.14
+French Polynesia,PF,United States,1.1,1.1
+Papua New Guinea,PG,United States,2.72,3.3
+Philippines,PH,United States,0.36,0.46
+Pakistan,PK,United States,0.32,0.36
+Poland,PL,United States,0.18,0.36
+Saint Pierre and Miquelon,PM,United States,1.84,1.84
+Puerto Rico,PR,United States,0.04,0.04
+Palestine,PS,United States,0.52,0.6
+Portugal,PT,United States,0.02,1
+Palau,PW,United States,1.02,1.02
+Paraguay,PY,United States,0.16,0.28
+Qatar,QA,United States,0.5,0.6
+Reunion,RE,United States,0.94,1.28
+Romania,RO,United States,0.02,0.06
+Serbia,RS,United States,0.8,1.28
+Russia,RU,United States,0.78,0.68
+Rwanda,RW,United States,0.82,0.82
+Saudi Arabia,SA,United States,0.3,0.3
+Solomon Islands,SB,United States,2.76,4.62
+Seychelles,SC,United States,2.7,2.7
+Sudan,SD,United States,0.68,0.72
+Sweden,SE,United States,0.04,0.12
+Singapore,SG,United States,0.08,0.12
+Slovenia,SI,United States,0.72,1.14
+Svalbard and Jan Mayen,SJ,United States,0.04,0.16
+Slovakia,SK,United States,0.06,0.2
+Sierra Leone,SL,United States,1.64,1.64
+San Marino,SM,United States,0.62,1.02
+Senegal,SN,United States,1.12,1.12
+Somalia,SO,United States,1.54,1.54
+Suriname,SR,United States,0.8,0.92
+South Sudan,SS,United States,1.26,1.4
+El Salvador,SV,United States,0.56,0.58
+Sint Maarten,SX,United States,0.3,0.32
+Syria,SY,United States,0.74,0.92
+Eswatini,SZ,United States,0.66,0.7
+Turks and Caicos Islands,TC,United States,0.62,0.98
+Chad,TD,United States,2,1.6
+Togo,TG,United States,1.08,1.08
+Thailand,TH,United States,0.2,0.2
+Tajikistan,TJ,United States,0.6,0.5
+East Timor,TL,United States,1.6,1.6
+Turkmenistan,TM,United States,0.66,0.66
+Tunisia,TN,United States,2.34,2.3
+Tonga,TO,United States,3.6,3.6
+Turkey,TR,United States,0.12,0.52
+Trinidad and Tobago,TT,United States,0.58,0.68
+Taiwan,TW,United States,0.2,0.38
+Tanzania,TZ,United States,1,1
+Ukraine,UA,United States,0.5,0.74
+Uganda,UG,United States,0.94,1
+United States,US,United States,0.02,0.02
+Uruguay,UY,United States,0.14,0.62
+Uzbekistan,UZ,United States,0.3,0.3
+Vatican City,VA,United States,0.04,0.1
+Saint Vincent and the Grenadines,VC,United States,0.68,0.8
+Venezuela,VE,United States,0.12,0.26
+British Virgin Islands,VG,United States,0.62,0.9
+U.S. Virgin Islands,VI,United States,0.08,0.08
+Vietnam,VN,United States,0.24,0.24
+Vanuatu,VU,United States,3.4,3.4
+Wallis and Futuna,WF,United States,0.04,0.04
+Samoa,WS,United States,3.9,3.9
+Kosovo,XK,United States,0.5,1.76
+Yemen,YE,United States,0.44,0.46
+Mayotte,YT,United States,0.94,1.28
+South Africa,ZA,United States,0.94,0.72
+Zambia,ZM,United States,1.3,1.44
+Zimbabwe,ZW,United States,0.72,1.56
